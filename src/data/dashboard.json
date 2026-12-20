@@ -1,0 +1,24 @@
+{
+  "categories": [
+    { "id": "cspm", "tab": "CSPM", "name": "CSPM Executive Dashboard", "widgets": [
+      { "id": "w1", "name": "Cloud Accounts", "type": "donut", "active": true, "center": "2",
+        "data": [{ "label": "Connected", "value": 2, "color": "#4f6ef7" }, { "label": "Not Connected", "value": 2, "color": "#dbe3ff" }] },
+      { "id": "w2", "name": "Cloud Account Risk Assessment", "type": "donut", "active": true, "center": "9659",
+        "data": [{ "label": "Failed", "value": 1689, "color": "#c62828" }, { "label": "Warning", "value": 681, "color": "#f4c430" }, { "label": "Not available", "value": 36, "color": "#b7bcc6" }, { "label": "Passed", "value": 7253, "color": "#1b9e5a" }] }
+    ] },
+    { "id": "cwpp", "tab": "CWPP", "name": "CWPP Dashboard", "widgets": [
+      { "id": "w3", "name": "Top 5 Namespace Specific Alerts", "type": "empty", "active": true },
+      { "id": "w4", "name": "Workload Alerts", "type": "empty", "active": true }
+    ] },
+    { "id": "image", "tab": "Image", "name": "Registry Scan", "widgets": [
+      { "id": "w5", "name": "Image Risk Assessment", "type": "bars", "active": true, "total": "1470", "caption": "Total Vulnerabilities",
+        "data": [{ "label": "Critical", "value": 9, "color": "#7a1010" }, { "label": "High", "value": 150, "color": "#d93a2b" }, { "label": "Medium", "value": 700, "color": "#ee9a3a" }, { "label": "Low", "value": 600, "color": "#f4c430" }, { "label": "Unknown", "value": 11, "color": "#b7bcc6" }] },
+      { "id": "w6", "name": "Image Security Issues", "type": "bars", "active": true, "total": "2", "caption": "Total Images",
+        "data": [{ "label": "Critical", "value": 2, "color": "#7a1010" }, { "label": "High", "value": 2, "color": "#d93a2b" }, { "label": "Medium", "value": 2, "color": "#ee9a3a" }, { "label": "Low", "value": 1, "color": "#f4c430" }] }
+    ] },
+    { "id": "ticket", "tab": "Ticket", "name": "Ticket Overview", "widgets": [
+      { "id": "w7", "name": "Open Tickets", "type": "text", "active": false, "text": "12 tickets are waiting for review. 3 of them are marked urgent." },
+      { "id": "w8", "name": "Resolved This Week", "type": "text", "active": false, "text": "28 tickets were closed in the last 7 days, 15% faster than last week." }
+    ] }
+  ]
+}

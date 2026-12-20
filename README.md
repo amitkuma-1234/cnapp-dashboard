@@ -16,3 +16,4 @@ Build for production: `npm run build`
 - Search across all widgets (drawer) and filter the dashboard (top search)
 - State lives in a Zustand store and persists in localStorage; the ⟳ button resets to the JSON defaults
 # cnapp-dashboard
+# cnapp-dashboard
